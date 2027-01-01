@@ -1,0 +1,31 @@
+[project]
+name = "word-loop"
+version = "1.0.0"
+requires-python = ">=3.12"
+authors = [
+    { name = "Артем Ященко", email = "yashenkoxciv@gmail.com" }
+]
+dependencies = [
+    "flet",
+    "fletbase-sdk"
+]
+description = "A three-language two-player association game with turn timers, word suggestions and saved scores."
+
+[dependency-groups]
+dev = [
+    "flet-cli",
+    "flet-desktop",
+    "flet-web"
+]
+
+[tool.flet.metadata]
+title = "Word Loop"
+
+[tool.flet]
+org = "dev.flet"
+company = "Артем Ященко"
+copyright = "Copyright (C) 2027 by Артем Ященко"
+product = "Word Loop"
+
+[tool.flet.app]
+path = "src"
